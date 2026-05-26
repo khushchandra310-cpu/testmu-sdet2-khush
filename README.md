@@ -62,18 +62,18 @@ The framework is designed using a clean and scalable architecture following Page
 
 src
 ├── main
-│    └── java
-│          ├── base
-│          ├── pages
-│          ├── utils
-│          └── listeners
+│ └── java
+│ ├── base
+│ ├── pages
+│ ├── utils
+│ └── listeners
 │
 └── test
 ├── java
-│     └── tests
-│           ├── ui
-│           ├── api
-│           └── integration
+│ └── tests
+│ ├── ui
+│ ├── api
+│ └── integration
 │
 └── resources
 ├── config
