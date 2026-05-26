@@ -92,3 +92,12 @@ src
 ```
 
 
+
+## 🤖 AI Usage
+
+AI tools (ChatGPT) were used for guidance in:
+- Framework structure design
+- Test strategy formatting
+- Documentation improvements
+- CI/CD setup understanding
+
